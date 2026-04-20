@@ -1,0 +1,18 @@
+#: locale=en
+
+## Media
+
+### Title
+album_A6335F1B_A867_F0C0_41C8_EC2DA4A8F23C.label = Photo Album photo_2_2026-04-20_07-56-12
+panorama_A3F0A12D_A861_30C0_41B2_40F2919E7C74.label = photo_1_2026-04-20_07-56-12
+album_A6335F1B_A867_F0C0_41C8_EC2DA4A8F23C_0.label = photo_2_2026-04-20_07-56-12
+panorama_A6A60FE2_A860_CF41_41E3_6403DC38E2CA.label = photo_2_2026-04-20_07-56-12
+panorama_A5A7A77B_A861_DF40_41E0_79824C471656.label = photo_3_2026-04-20_07-56-12
+panorama_A7A640DD_A860_F140_41D1_EAFE3A675CDA.label = photo_4_2026-04-20_07-56-12
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 1
